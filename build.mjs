@@ -69,9 +69,6 @@ function page({ path, title, description, image = 'camera-set', body }) {
   <meta property="og:description" content="${description}">
   <meta property="og:image" content="${metaImage}">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
   <script src="/site.js" defer></script>
 </head>
