@@ -49,7 +49,7 @@ export const services = [
 export const anniversaryFilm = {
   id: 'anniversary-summary', name: 'Anniversary Summary', category: 'Videography',
   image: 'anniversary-film', alt: 'Guests walking together in a frame from the anniversary film',
-  width: 480, height: 270, source: 'https://www.youtube.com/watch?v=NvPgv0UYegY', video: 'NvPgv0UYegY',
+  width: 824, height: 464, source: 'https://www.youtube.com/watch?v=NvPgv0UYegY', video: 'NvPgv0UYegY',
 };
 
 export const story = {

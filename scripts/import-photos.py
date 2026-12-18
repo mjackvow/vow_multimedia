@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageFilter, ImageOps
 
 SITE = Path(__file__).resolve().parents[1]
 PHOTO_FORMATS = {".jpg", ".jpeg", ".png", ".webp"}
@@ -17,6 +17,19 @@ def save_photo(image, path, limit, quality):
     output.thumbnail((limit, limit), Image.Resampling.LANCZOS)
     output.save(path, "WEBP", quality=quality, method=4)
     return output.size
+
+
+def upscale_small_photo(image):
+    """Reduce display blur with resampling and restrained edge sharpening."""
+    long_edge = max(image.size)
+    if long_edge >= 824:
+        return image
+
+    # Cap enlargement for any very small source. Larger originals retain their pixels.
+    scale = min(4, 824 / long_edge)
+    size = tuple(round(dimension * scale) for dimension in image.size)
+    enlarged = image.resize(size, Image.Resampling.LANCZOS)
+    return enlarged.filter(ImageFilter.UnsharpMask(radius=1.4, percent=70, threshold=3))
 
 
 def import_album(root, album):
@@ -43,8 +56,9 @@ def import_album(root, album):
             continue
         seen.update((key, signature))
 
-        width, height = save_photo(image, destination / f"{key}.webp", 1600, 86)
-        save_photo(image, destination / f"{key}-thumb.webp", 520, 79)
+        display = upscale_small_photo(image)
+        width, height = save_photo(display, destination / f"{key}.webp", 1600, 86)
+        save_photo(display, destination / f"{key}-thumb.webp", 520, 79)
         photos.append({"key": key, "width": width, "height": height})
 
     if not photos or not any(photo["key"].split("-")[0] == album["cover"] for photo in photos):
