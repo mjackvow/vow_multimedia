@@ -16,7 +16,7 @@ function header(current) {
   const links = [['Home', '/'], ['Services', '/services'], ['Portfolio', '/portfolio'], ['About Me', '/about']];
   return `<header class="header">
     <div class="shell header-inner">
-      <a class="wordmark" href="/" aria-label="Vow Multimedia home"><img src="/icon.svg" alt="" width="38" height="38"><span>VOW<small>MULTIMEDIA</small></span></a>
+      <a class="wordmark" href="/" aria-label="Vow Multimedia home"><img src="/logo.jpg" alt="Vow Multimedia" width="1295" height="613"></a>
       <nav class="nav" aria-label="Main navigation">
         ${links.map(([label, href]) => `<a href="${href}"${current === href ? ' aria-current="page"' : current.startsWith(href + '/') ? ' aria-current="location"' : ''}>${label}</a>`).join('')}
       </nav>
@@ -33,7 +33,7 @@ function footer() {
     <div class="shell">
       <div class="footer-grid">
         <section class="footer-intro">
-          <a class="wordmark" href="/" aria-label="Vow Multimedia home"><img src="/icon.svg" alt="" width="38" height="38"><span>VOW<small>MULTIMEDIA</small></span></a>
+          <a class="wordmark" href="/" aria-label="Vow Multimedia home"><img src="/logo.jpg" alt="Vow Multimedia" width="1295" height="613"></a>
           <p>Media production, custom printing and internet café services in Driekop.</p>
         </section>
         <section>
@@ -74,7 +74,7 @@ function page({ path, title, description, image = featuredSlides[0].url, body })
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
   <meta property="og:image" content="${metaImage}">
-  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/logo.jpg" type="image/jpeg">
   <link rel="stylesheet" href="/style.css">
   <script src="/site.js" defer></script>
 </head>
