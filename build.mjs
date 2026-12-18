@@ -160,8 +160,8 @@ const pages = [
   { file: 'portfolio.html', path: '/portfolio', title: 'Portfolio | Vow Multimedia',
     description: 'Explore Vow Multimedia albums for weddings, graduations, portraits, printing and more.',
     body: intro('Portfolio', 'Work by <em>Vow.</em>', 'Browse our wedding photography, filming, portraits and print work by album.') + portfolioIndex() + contactBand() },
-  { file: 'about.html', path: '/about', title: 'About Promise Mukwala | Vow Multimedia',
-    description: 'Read how Promise Mukwala started Vow Multimedia in high school in 2008 and went on to open a photo studio in 2023.',
+  { file: 'about.html', path: '/about', title: 'About Promise Mokwala | Vow Multimedia',
+    description: 'Read how Promise Mokwala started Vow Multimedia in high school in 2008 and went on to open a photo studio in 2023.',
     image: albumById('studio-history').coverPhoto.url, body: aboutPage() + contactBand() + reviews() },
   ...albums.filter(album => album.id !== 'studio-history').map(album => ({
     file: `portfolio/${album.id}.html`, path: album.href, title: `${album.name} | Vow Multimedia Portfolio`,

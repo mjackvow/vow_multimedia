@@ -3,8 +3,8 @@ import { business, story } from './content.mjs';
 
 const history = albumById('studio-history');
 const photo = (id, alt) => ({ ...history.photos.find(item => item.key.split('-')[0] === id), alt });
-const earlyCamera = photo('55560529', 'Promise Mukwala with a tripod in a pink event marquee');
-const founderPortrait = photo('690634601', 'Promise Mukwala carrying a camera and tripod at an indoor event');
+const earlyCamera = photo('55560529', 'Promise Mokwala with a tripod in a pink event marquee');
+const founderPortrait = photo('690634601', 'Promise Mokwala carrying a camera and tripod at an indoor event');
 
 const chapters = [
   {

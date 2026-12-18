@@ -53,9 +53,9 @@ export const anniversaryFilm = {
 };
 
 export const story = {
-  founder: 'Promise Mukwala',
-  location: 'Mylaan Section, Hammanskraal',
+  founder: 'Promise Mokwala',
+  location: 'Maelwane Section, Ga Mongatane, Driekop',
   start: 2008,
   studio: 2023,
-  summary: 'Promise Mukwala started Vow Multimedia in 2008 while he was still in high school. From graduation photos and small parties, he grew the business into a studio for weddings, events, portraits and printing.',
+  summary: 'Promise Mokwala started Vow Multimedia in 2008 while he was still in high school. From graduation photos and small parties, he grew the business into a studio for weddings, events, portraits and printing.',
 };
