@@ -1,0 +1,16 @@
+[
+  {"id":"weddings","name":"Weddings","group":"Photography","folder":"PHOTOGRAPHY/WEDDINGS","cover":"684283126","alt":"Bride and bridesmaids standing together in a garden"},
+  {"id":"wedding-films","name":"Wedding film sets","group":"Videography","folder":"VIDEOGRAPHY/WEDDINGS","cover":"558009656","alt":"Vow Multimedia camera crew filming under a wedding marquee"},
+  {"id":"events","name":"Events & celebrations","group":"Photography","folder":"PHOTOGRAPHY/EVENTS & OTHERS","cover":"480787833","alt":"A couple in evening wear walking through a celebration"},
+  {"id":"portraits","name":"Portrait sessions","group":"Photography","folder":"PHOTOGRAPHY/PHOTOSHOOTS","cover":"467712900","alt":"Family posing in coordinated red and black outfits"},
+  {"id":"graduations","name":"Graduations","group":"Photography","folder":"PHOTOGRAPHY/GRADUATIONS","cover":"470177234","alt":"Young graduate holding a framed graduation portrait"},
+  {"id":"birthdays","name":"Birthday parties","group":"Photography","folder":"PHOTOGRAPHY/BIRTHDAY PARTIES","cover":"481258528","alt":"Child beside blue balloons and a space-themed birthday backdrop"},
+  {"id":"behind-the-camera","name":"Behind the camera","group":"Videography","folder":"Behind The Camera","cover":"682663907","alt":"Videographer operating a camera outdoors"},
+  {"id":"event-film-sets","name":"Event film sets","group":"Videography","folder":"VIDEOGRAPHY/OTHERS","cover":"474621752","alt":"Video camera set up to record an outdoor event"},
+  {"id":"t-shirts","name":"T-shirt printing","group":"Printing","folder":"PRINTING/T-SHIRT PRINTING","cover":"476430032","alt":"Yellow jersey with red heat-pressed lettering and a number"},
+  {"id":"mugs-and-gifts","name":"Mugs & other prints","group":"Printing","folder":"PRINTING/MUGS & OTHERS","cover":"144678030","alt":"Personalised mugs with printed photographs"},
+  {"id":"posters","name":"Posters","group":"Printing","folder":"PRINTING/POSTERS","cover":"798064026","alt":"Printed signage mounted on an exterior wall"},
+  {"id":"internet-cafe","name":"Internet café","group":"Studio","folder":"INTERNET CAFE","cover":"82037110","alt":"Computer and equipment at a Vow Multimedia workstation"},
+  {"id":"the-studio","name":"The Vow studio","group":"Studio","folder":"The VOW Studio","cover":"480639362","alt":"Vow Multimedia storefront and branded car"},
+  {"id":"studio-history","name":"Studio history","group":"Studio","folder":"ABOUT","cover":"690634601","alt":"Promise Mukwala carrying a camera and tripod at an indoor event"}
+]

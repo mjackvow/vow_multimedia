@@ -1,6 +1,6 @@
 # Vow Multimedia
 
-Business website for Vow Multimedia in Driekop, South Africa. Includes Home, Services and Portfolio pages.
+Business website for Vow Multimedia in Driekop, South Africa. Includes Home, Services, Portfolio and About Me pages.
 
 ## Build
 
@@ -8,6 +8,10 @@ Run `node build.mjs` with Node.js 20 or later. The command generates the site in
 
 ## Update the website
 
-- Edit `content.mjs` to change the business details, service prices or portfolio entries.
+- Edit `content.mjs` to change the business details, service prices or founder details.
 - The current service prices are provisional amounts in South African rand. Confirm the rates with the business before presenting them as final.
-- Portfolio entries credit their original Instagram, YouTube or WhatsApp catalogue source. Optimised images live in `public/media`. Video playback uses the original YouTube upload.
+- Video playback uses the original YouTube upload.
+
+## Refresh the albums
+
+Update `album-definitions.json` if a folder or album cover changes. Run `python scripts/import-photos.py path/to/business-photo-folders` with Pillow installed. The import removes duplicates within each folder and creates the gallery manifest, full-size web images and lazy-loaded thumbnails. Commit the generated `public/albums/` and `album-photos.json` updates together. `albums.mjs` selects the homepage carousel photos, and `story.mjs` selects the About images from the ABOUT folder.

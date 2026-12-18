@@ -17,7 +17,7 @@ export const business = {
 
 export const services = [
   {
-    id: 'media', name: 'Media production', image: 'camera-set',
+    id: 'media', name: 'Media production', album: 'behind-the-camera',
     summary: 'Event photography, videography and portraits for the moments you want to keep.',
     items: [
       { name: 'Event photography', price: 'R850', unit: 'from', detail: 'Coverage for celebrations, functions and gatherings.' },
@@ -26,7 +26,7 @@ export const services = [
     ],
   },
   {
-    id: 'printing', name: 'Printing & design', image: 'printed-jersey',
+    id: 'printing', name: 'Printing & design', album: 't-shirts',
     summary: 'Custom heat-pressed apparel, posters and graphics for occasions, teams and businesses.',
     items: [
       { name: 'Custom T-shirt printing', price: 'R150', unit: 'from', detail: 'Heat-press printing for personal, team and business apparel.' },
@@ -35,7 +35,7 @@ export const services = [
     ],
   },
   {
-    id: 'cafe', name: 'Internet café', image: 'studio-exterior',
+    id: 'cafe', name: 'Internet café', album: 'internet-cafe',
     summary: 'Internet access and everyday document services at our Driekop studio.',
     items: [
       { name: 'Internet access', price: 'R20', unit: 'per hour', detail: 'Browse, email and work online.' },
@@ -46,43 +46,16 @@ export const services = [
   },
 ];
 
-const instagram = (code) => `https://www.instagram.com/p/${code}/`;
+export const anniversaryFilm = {
+  id: 'anniversary-summary', name: 'Anniversary Summary', category: 'Videography',
+  image: 'anniversary-film', alt: 'Guests walking together in a frame from the anniversary film',
+  width: 480, height: 270, source: 'https://www.youtube.com/watch?v=NvPgv0UYegY', video: 'NvPgv0UYegY',
+};
 
-export const projects = [
-  {
-    id: 'outdoor-portraits', name: 'Outdoor portraits', category: 'Photography',
-    image: 'outdoor-portraits', alt: 'Two people posing outdoors in a collage of three portraits',
-    width: 1080, height: 1440, source: instagram('DSW-7hvCEBl'), platform: 'Instagram',
-  },
-  {
-    id: 'printed-jersey', name: 'Custom jersey lettering', category: 'Printing',
-    image: 'printed-jersey', alt: 'A yellow jersey heat-pressed with red lettering and the number 15',
-    width: 1080, height: 1080, source: instagram('CtwjItVoZHQ'), platform: 'Instagram',
-  },
-  {
-    id: 'birthday-portrait', name: 'Birthday portrait', category: 'Photography',
-    image: 'birthday-portrait', alt: 'Birthday portrait in front of blue balloons and space-themed decorations',
-    width: 1080, height: 1080, source: instagram('C_sDujCiuiS'), platform: 'Instagram',
-  },
-  {
-    id: 'anniversary-summary', name: 'Anniversary Summary', category: 'Videography',
-    image: 'anniversary-film', alt: 'Guests walking together in a frame from the anniversary film',
-    width: 480, height: 270, source: 'https://www.youtube.com/watch?v=NvPgv0UYegY',
-    platform: 'YouTube', video: 'NvPgv0UYegY',
-  },
-  {
-    id: 'camera-set', name: 'Behind the camera', category: 'Videography',
-    image: 'camera-set', alt: 'Vow Multimedia cameras and lighting equipment set up to film an event',
-    width: 1080, height: 1440, source: instagram('DPUdmWuiIFZ'), platform: 'Instagram',
-  },
-  {
-    id: 'business-sign', name: 'Outdoor business signage', category: 'Printing',
-    image: 'business-sign', alt: 'Printed roadside sign for Lekwa Hatchery and Poultry',
-    width: 600, height: 600, source: business.catalog, platform: 'WhatsApp catalogue',
-  },
-  {
-    id: 'studio-exterior', name: 'The Vow studio', category: 'Studio',
-    image: 'studio-exterior', alt: 'Vow Multimedia storefront with a hand-painted mural showing its services',
-    width: 1080, height: 838, source: instagram('CtJFvFIId8g'), platform: 'Instagram',
-  },
-];
+export const story = {
+  founder: 'Promise Mukwala',
+  location: 'Mylaan Section, Hammanskraal',
+  start: 2008,
+  studio: 2023,
+  summary: 'Promise Mukwala started Vow Multimedia in 2008 while he was still in high school. From graduation photos and small parties, he grew the business into a studio for weddings, events, portraits and printing.',
+};
