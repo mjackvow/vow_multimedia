@@ -32,14 +32,22 @@ export const albumById = (id) => {
 export const featuredSlides = [
   ['weddings', '684283126', 'Bride and bridesmaids standing together in a garden', 'Wedding portraits'],
   ['weddings', '558986649', 'Bride and groom exchanging rings during their ceremony', 'The ceremony'],
-  ['weddings', '480350447', 'Newlyweds smiling together with a view of the hills', 'Newlyweds'],
+  ['weddings', '686524288', 'Bride and groom smiling together in a garden', 'Newlyweds', '14%'],
   ['weddings', '684430779', 'Close-up bridal portrait under a blue veil', 'Bridal portrait'],
   ['weddings', '560375365', 'Wedding couple in matching traditional attire', 'Traditional wedding'],
   ['wedding-films', '558009656', 'Vow Multimedia camera crew filming under a wedding marquee', 'Behind the wedding film'],
-  ['events', '480787833', 'A couple in evening wear walking through a celebration', 'Events & celebrations'],
-].map(([id, prefix, alt, name]) => {
+  ['weddings', '684380779', 'Groom and groomsmen in black suits on a lawn', 'The groomsmen'],
+  ['weddings', '654202644', 'A couple in copper outfits standing on a stage with their guests', 'Wedding reception'],
+  ['weddings', '558890875', 'Bride and bridesmaids holding bouquets in a courtyard', 'The bridal party'],
+  ['behind-the-camera', '682663907', 'Videographer operating a camera outdoors', 'On location'],
+  ['weddings', '655060919', 'Bride with a bouquet beside the groom in a white dinner jacket', 'Bride and groom', '15%'],
+  ['weddings', '558868186', 'Bride seated at a table outdoors with flowers nearby', 'Garden wedding'],
+  ['events', '551043294', 'Reception table with gold plates, orange napkins and glassware', 'Reception details'],
+  ['weddings', '742129826', 'Bride holding a bouquet beside the groom in a cream suit', 'Wedding couple', '20%'],
+  ['weddings', '558867121', 'Bride and groom sitting on a lawn with their wedding party behind them', 'The wedding party'],
+].map(([id, prefix, alt, name, position]) => {
   const album = albumById(id);
-  return { ...photoIn(album, findPhoto(album, prefix), alt), name, href: album.href };
+  return { ...photoIn(album, findPhoto(album, prefix), alt), name, position, href: album.href };
 });
 
 export function photoTag(photo, { full = false, eager = false } = {}) {

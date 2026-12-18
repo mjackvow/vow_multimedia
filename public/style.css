@@ -249,7 +249,7 @@ body:has(.viewer[open]) { overflow: hidden; }
 .carousel-window::-webkit-scrollbar { display: none; }
 .carousel-slide { flex: 0 0 100%; min-width: 0; height: 100%; position: relative; overflow: hidden; scroll-snap-align: start; }
 .carousel-slide a { position: absolute; inset: 0; display: block; }
-.carousel-slide img { height: 100%; object-fit: cover; object-position: center 40%; user-select: none; }
+.carousel-slide img { height: 100%; object-fit: cover; object-position: center var(--slide-position, 40%); user-select: none; }
 .carousel-slide::after { content: ""; position: absolute; inset: 57% 0 0; background: linear-gradient(transparent, #141b14da); pointer-events: none; }
 .carousel-slide figcaption { position: absolute; z-index: 1; bottom: 18px; left: 17px; max-width: calc(100% - 154px); font-size: .8rem; font-weight: 800; color: white; pointer-events: none; line-height: 1.25; }
 .carousel-controls { position: absolute; z-index: 2; right: 11px; bottom: 10px; display: flex; align-items: center; gap: 5px; padding: 4px; border: 1px solid #ced8cd58; border-radius: 999px; background: #171c18ed; }

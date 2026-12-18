@@ -8,7 +8,7 @@ const portfolioAlbums = albums.filter(album => album.id !== 'studio-history');
 export function heroCarousel() {
   return `<div class="hero-carousel" role="region" aria-roledescription="carousel" aria-label="Featured work">
     <div class="carousel-window" tabindex="0" aria-label="Swipe or use the arrow keys to browse photos">
-      ${featuredSlides.map((slide, index) => `<figure class="carousel-slide" aria-label="Photo ${index + 1} of ${featuredSlides.length}">
+      ${featuredSlides.map((slide, index) => `<figure class="carousel-slide" aria-label="Photo ${index + 1} of ${featuredSlides.length}"${slide.position ? ` style="--slide-position: ${slide.position}"` : ''}>
         <a href="${slide.href}" aria-label="${slide.name}, view album">${photoTag(slide, { full: true, eager: index === 0 })}</a>
         <figcaption>${slide.name}</figcaption>
       </figure>`).join('')}
